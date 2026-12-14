@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# Connectome data is downloaded from GitHub on first use (~100 MB) and cached here
+data/
+results/
